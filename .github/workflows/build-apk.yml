@@ -10,12 +10,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Unzip project
-        run: unzip -o exam-editor-android-project.zip -d .     
       - name: Unzip project
         run: unzip -o exam-editor-android-project.zip -d .
 
