@@ -14,7 +14,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-            - name: Unzip project
+      - name: Unzip project
+        run: unzip -o exam-editor-android-project.zip -d .     
+      - name: Unzip project
         run: unzip -o exam-editor-android-project.zip -d .
 
       - name: Set up Java
