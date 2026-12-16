@@ -14,8 +14,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Unzip project
-        run: unzip -o exam-editor-android-project.zip -d .      - name: Set up Java
+            - name: Unzip project
+        run: unzip -o exam-editor-android-project.zip -d .
+
+      - name: Set up Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
